@@ -3,7 +3,7 @@
 A modern, full-featured Single Page Application (SPA) for digital book retail and catalog administration built with React 18, CSS Design Tokens, and Node.js.
 
 ## 🚀 Live Demo
-- **Vercel Production URL:** https://bookverse-online.vercel.app
+- **Vercel Production URL:** https://bookverse-store.vercel.app
 
 ---
 
