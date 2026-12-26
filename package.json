@@ -1,0 +1,20 @@
+{
+  "name": "bookverse-frontend",
+  "version": "1.0.0",
+  "description": "React.js Single Page Frontend for BookVerse Online Bookstore Management System",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 3000"
+  },
+  "keywords": [
+    "react",
+    "bookverse",
+    "frontend",
+    "online-bookstore"
+  ],
+  "author": "BookVerse Team",
+  "license": "ISC",
+  "dependencies": {
+    "localtunnel": "^2.0.2"
+  }
+}

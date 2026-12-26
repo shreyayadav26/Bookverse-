@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="400" viewBox="0 0 300 400">
+  <rect width="300" height="400" fill="#1e3a8a"/>
+  <text x="150" y="180" font-family="serif" font-size="24" fill="#ffffff" text-anchor="middle" font-weight="bold">BookVerse</text>
+  <text x="150" y="220" font-family="sans-serif" font-size="14" fill="#93c5fd" text-anchor="middle">Indian Literature &amp; Classics</text>
+</svg>
